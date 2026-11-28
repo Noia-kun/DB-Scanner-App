@@ -75,10 +75,10 @@ export function ActionButton({ label, icon, onPress, variant = "secondary", styl
   );
 }
 
-export function StatusPill({ label, tone = "live", icon = "radio-button-checked" }: { label: string; tone?: "live" | "warning" | "danger" | "offline"; icon?: React.ComponentProps<typeof MaterialIcons>["name"] }) {
+export function StatusPill({ label, tone = "live", icon = "radio-button-checked", onDark = false }: { label: string; tone?: "live" | "warning" | "danger" | "offline"; icon?: React.ComponentProps<typeof MaterialIcons>["name"]; onDark?: boolean }) {
   const color = tone === "warning" ? palette.amber : tone === "danger" ? palette.danger : tone === "offline" ? palette.purple : palette.brand;
   return (
-    <View style={styles.statusPill} accessibilityLabel={label} accessibilityRole="text">
+    <View style={[styles.statusPill, onDark && { backgroundColor: "rgba(255,255,255,0.92)" }]} accessibilityLabel={label} accessibilityRole="text">
       <MaterialIcons name={icon} size={12} color={color} />
       <Text style={[styles.statusText, { color }]}>{label}</Text>
     </View>

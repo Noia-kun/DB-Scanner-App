@@ -184,7 +184,7 @@ export default function ScannerScreen() {
           </View>
 
           <View style={styles.cameraTopStatus}>
-            <StatusPill label={feedback === "warmup" ? "Warming up" : isDenied ? "Permission needed" : "Back camera"} tone={feedback === "warmup" || isDenied ? "warning" : "live"} icon={feedback === "warmup" ? "hourglass-top" : isDenied ? "lock" : "camera-alt"} />
+            <StatusPill onDark label={feedback === "warmup" ? "Warming up" : isDenied ? "Permission needed" : "Back camera"} tone={feedback === "warmup" || isDenied ? "warning" : "live"} icon={feedback === "warmup" ? "hourglass-top" : isDenied ? "lock" : "camera-alt"} />
           </View>
 
           {feedback && feedback !== "warmup" && (
