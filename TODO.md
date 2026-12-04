@@ -1,8 +1,8 @@
 # DBScan deliverables
 
-## 0. Doha Bank-inspired scanner identity
-- [x] Replace the current DBScan corner-bracket logo with a Doha Bank-inspired deep-blue and sand D sail mark.
-- [x] Add a sand-beige scanner border/reticle around the mark and a `Smart Scanner` qualifier after `DOHA BANK SCAN` so the app logo is distinct from the plain Doha Bank logo.
+## 0. DB Scan-inspired scanner identity
+- [x] Replace the current DBScan corner-bracket logo with a DB Scan-inspired deep-blue and sand D sail mark.
+- [x] Add a sand-beige scanner border/reticle around the mark and a `Smart Scanner` qualifier after `DB SCAN` so the app logo is distinct from the plain DB Scan logo.
 
 ## 1. Camera scanner and onboarding
 - [x] First-run onboarding requests camera permission and presents a concise 10-second scanning tutorial, including a clear re-request path when permission is denied.
@@ -24,11 +24,11 @@
 - [x] Settings expose default mode, haptic feedback, sound feedback, auto-copy, the company theme, and clear-history controls.
 - [x] Large touch targets, accessible labels, responsive portrait layout, and smooth mode-toggle animation are applied throughout.
 
-## 5. Doha Bank-inspired visual theme
-- [x] Replace the existing green control-room palette with a Doha Bank-inspired palette using deep blue for primary app anchors and sand beige for active scan states and primary actions.
+## 5. DB Scan-inspired visual theme
+- [x] Replace the existing green control-room palette with a DB Scan-inspired palette using deep blue for primary app anchors and sand beige for active scan states and primary actions.
 - [x] Carry the revised palette through the scanner, result, history, settings, tab bar, native splash, and adaptive icon background while preserving readable contrast for text, warnings, offline state, and destructive actions.
 
-## 6. Doha Bank-inspired light balance
+## 6. DB Scan-inspired light balance
 - [x] Rebalance the app to a mostly white and soft-ivory foundation, using deep blue as the primary company color and sand beige as the signature highlight rather than treating the interface as a two-color dark theme.
 - [x] Preserve clear supporting neutrals and distinct utility colors for muted text, borders, warnings, offline state, and destructive actions across scanner, result, history, settings, navigation, splash, and adaptive icon surfaces.
 
