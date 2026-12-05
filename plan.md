@@ -51,3 +51,15 @@ The company integration uses a swappable `CompanyApi` contract in `lib/company-a
 The result route performs company lookup after local decoding. Found items render name, SKU, location, status, and last-updated metadata with role-gated Update location and Edit info actions. Unknown codes offer Add new item with the scanned code prefilled or Scan again. Offline lookup returns cached data only; unknown offline codes show an offline state rather than claiming the item does not exist. Add/edit forms require confirmation for overwrites and preserve pending sync state.
 
 New project modules are `lib/company-api.ts` for the adapter contract/mock/HTTP seam, `lib/company-store.tsx` for auth/cache/queue/sync state, and `app/login.tsx` for employee sign-in. The existing scanner, history, settings, light theme, accessibility labels, and large touch targets remain the primary shell.
+
+## UI refinement plan
+
+The app is a work tool, so it follows an operate-first approach: speed and clarity outrank decoration. The current identity (deep blue and sand, the D mark, light theme only) stays.
+
+- **Scanner:** the camera is the screen. Mode toggle sits above it; guidance text sits on the camera.
+- **Result:** decoded content first, then the inventory match with Update location and Edit info, then secondary actions (copy, share, open).
+- **Copy:** plain, task-based wording replaces marketing-style lines.
+- **Production vs demo:** demo and simulation controls are removed from the main UI or gated behind a dev flag.
+- **Visual system:** fix small-text contrast, strengthen the primary button, and vary type weight and card treatment to reduce template sameness.
+
+Order of work: layout (scanner and result), then clarify (copy and demo controls), then typography and color.

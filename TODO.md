@@ -46,3 +46,12 @@
 - [x] Keep scanning and local history fully functional when the API is unavailable; cloud lookup degrades to cached data or an explicit offline state.
 - [x] Queue add/update actions while offline, sync automatically when connectivity returns, show queued/syncing/synced/error state, and never silently drop a queued action.
 - [x] Every cloud mutation records employee, timestamp, old values, and new values, including queued mutations that later sync.
+
+## 10. UI refinement (critique-driven)
+- [ ] Scanner screen: remove the header block (kicker, title, subtitle) so the camera fills the screen, with guidance text overlaid on the camera.
+- [ ] Result screen: remove the hero (icon and "Readable signal."); show decoded content, then the inventory match, then copy/share/open actions.
+- [ ] Remove demo-only controls from the production UI ("Poor light", simulated offline icon, "Works offline" link), or hide them behind a dev flag.
+- [ ] Replace poetic copy with plain task language ("Scan the signal", "Decoder live", "Control room").
+- [ ] Fix contrast: muted grey and amber text at small sizes, and the "Smart Scanner" sand text under the logo (WCAG AA).
+- [ ] Strengthen the primary button so it is clearly distinct from secondary buttons.
+- [ ] Reduce template repetition: tiny uppercase labels, weight-900 titles, and identical white cards on every screen.
